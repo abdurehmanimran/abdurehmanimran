@@ -1,4 +1,7 @@
-- 👋 Hi, I’m Abdur Rehman Imran.
-- 👀 I’m interested in Tech and Computers.
-- 🌱 I’m trying to learn new things.
-- 🔧 I'm currently building **pacx**.
+<div align="center">
+
+<h1 align="center">Some Stats</h1>
+
+![GitHub Streak](https://github-streak-bijay-shre-stha.vercel.app/api/streak-image?username=abdurehmanimran&theme=default)
+
+</div>
