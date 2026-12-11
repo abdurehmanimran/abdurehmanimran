@@ -1,6 +1,6 @@
 <div align="center">
-  
-<img width="754" alt="contrib" src="https://github.com/user-attachments/assets/76f11e56-dd38-44a1-ad75-40c07ad9f895" />
+
+<img width="754" alt="card" src="https://github.com/user-attachments/assets/6f35ae6d-724d-4a11-af39-3888b10ad121" />
 
 ![GitHub Streak](https://github-streak-bijay-shre-stha.vercel.app/api/streak-image?username=abdurehmanimran&theme=default)
 
